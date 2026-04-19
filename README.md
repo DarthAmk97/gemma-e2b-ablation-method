@@ -1,6 +1,6 @@
 ﻿# Gemma 4 E2B Runtime Ablation Method
 
-This repo packages the **text-side runtime refusal-direction ablation method** for:
+This repo packages the **runtime refusal-direction ablation method** for:
 
 - `google/gemma-4-E2B-it`
 
@@ -89,7 +89,6 @@ python run_runtime_ablation_gemma4.py `
 
 ## Notes
 
-- This package focuses on the **text-side** refusal-direction method only. The original Gemma 4 E2B base model is multimodal, but the ablation prompts used here are the original text prompt pools from this repo.
 - The compute script stores:
   - normalized per-layer directions
   - per-layer norms
