@@ -10,7 +10,6 @@ It includes only:
 - a per-layer refusal-direction computation script
 - a runtime hook inference script
 
-It does **not** include Step 2 training, merging, benchmarking, or quantization.
 
 ## Files
 
